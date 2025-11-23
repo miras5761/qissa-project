@@ -1,0 +1,34 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:qissadb
+    username: sa
+    password: password
+    driver-class-name: org.h2.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+server:
+  port: 8080
+
+jwt:
+  secret: cd22f87ed125cf1bc0c485e041fe0b2cd96de7e060e9527f39a4bacd9ff3e001
+  expiration: 86400000
+
+openai:
+  api:
+    key: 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
+
+logging:
+  level:
+    com.qissa: DEBUG
+    org.springframework.security: DEBUG
